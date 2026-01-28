@@ -1,0 +1,3 @@
+background = F7F7F9
+blue battens = 3F75B7
+white battens = Colors.white
